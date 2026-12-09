@@ -3,6 +3,8 @@
 #include <vector>
 #include <string>
 
+using namespace std;
+
 enum class HandRank {
     HIGH_CARD = 1,
     PAIR,
@@ -18,10 +20,9 @@ enum class HandRank {
 
 struct HandResult {
     HandRank rank;
-    std::vector<int> kickers;
-    std::string name;
-    std::string details;
-    std::vector<Card> bestCards;
+    vector<int> kickers;
+    string name;
+    vector<Card> bestCards;
     
     bool operator>(const HandResult& other) const;
     bool operator<(const HandResult& other) const;
@@ -30,8 +31,8 @@ struct HandResult {
 
 class HandEvaluator {
 public:
-    static HandResult evaluate(const std::vector<Card>& holeCards, const std::vector<Card>& board);
-    static std::string rankToString(HandRank rank);
+    static HandResult evaluate(const vector<Card>& holeCards, const vector<Card>& board);
+    static string rankToString(HandRank rank);
 private:
-    static HandResult evaluate5(const std::vector<Card>& cards);
+    static HandResult evaluate5(const vector<Card>& cards);
 };

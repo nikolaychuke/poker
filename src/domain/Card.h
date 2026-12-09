@@ -1,7 +1,7 @@
 #pragma once
 #include <string>
-#include <vector>
-#include <algorithm>
+
+using namespace std;
 
 enum class Suit { HEARTS, DIAMONDS, CLUBS, SPADES };
 enum class Rank { TWO=2, THREE, FOUR, FIVE, SIX, SEVEN, EIGHT, NINE, TEN, JACK, QUEEN, KING, ACE };
@@ -10,8 +10,8 @@ struct Card {
     Rank rank;
     Suit suit;
 
-    std::string toString() const {
-        std::string r, s;
+    string toString() const {
+        string r, s;
         switch(rank) {
             case Rank::TWO: r="2"; break; case Rank::THREE: r="3"; break;
             case Rank::FOUR: r="4"; break; case Rank::FIVE: r="5"; break;

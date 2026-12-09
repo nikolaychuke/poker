@@ -1,15 +1,16 @@
 #pragma once
-#include <vector>
 #include <string>
 #include "Card.h"
 
+using namespace std;
+
 struct HandHistory {
     int number;
-    std::string playerCardsStr;
-    std::string boardStr;
-    std::string opponentsStr;
-    std::string action;
-    std::string result;
-    std::string winningReason;
+    string playerCardsStr;
+    string boardStr;
+    string opponentsStr;
+    string action;
+    string result;
+    string winningReason;
     int stackAfter;
 };

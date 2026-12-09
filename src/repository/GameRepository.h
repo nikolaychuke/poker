@@ -3,17 +3,19 @@
 #include <vector>
 #include "domain/GameModels.h"
 
+using namespace std;
+
 class GameRepository {
 private:
-    std::string connStr_;
+    string connStr_;
 public:
-    explicit GameRepository(std::string connStr);
+    explicit GameRepository(string connStr);
     
-    int createGame(const std::string& playerName, int mode, int initialStack, int oppCount);
-    void finishGame(int gameId, int finalStack, const std::string& result);
+    int createGame(const string& playerName, int mode, int initialStack, int oppCount);
+    void finishGame(int gameId, int finalStack, const string& result);
     void saveHand(int gameId, const HandHistory& hand);
     
-    std::vector<std::string> getAllPlayers();
-    void printPlayerGames(const std::string& playerName);
-    void printHandHistory(const std::string& playerName, int gameIndex);
+    vector<string> getAllPlayers();
+    void printPlayerGames(const string& playerName);
+    void printHandHistory(const string& playerName, int gameIndex);
 };
